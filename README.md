@@ -31,6 +31,9 @@
 - CTN-1.0.8b2[^first] (Cetin)
 [^first]: Firmware in this repository has been pre-patched to remove ISP configuration and allow full shell access.
 
+## Known issues and bugs
+- After months of uptime (observed at 4 mo), `/bin/tr142_app` might enter infinite loop after RTK_TR142_IOCTL_SET_QOS_QUEUES command, using 100% of one CPU core, reboot fixes this state.
+
 ## List of partitions
 `cat /proc/mtd`
 
